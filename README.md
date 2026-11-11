@@ -1,46 +1,71 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:831843,50:BE185D,100:DB2777&height=130&section=header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:831843,50:BE185D,100:DB2777&height=120&section=header" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&color=F472B6&center=true&vCenter=true&width=500&height=40&repeat=false&lines=Andrea+C." />
+
+<img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=400&size=17&color=F472B6&center=true&vCenter=true&width=560&height=30&repeat=true&pause=1100&lines=IT+Student;Interested+in+Mobile+Development;Learning+to+Build;Designing+Interfaces;Building+Software;Always+Curious;Still+Figuring+Things+Out" alt="Andrea C." />
+
+<sub><i>2 and a half years as an IT student, because I spent a year studying Animation.</i></sub>
 
 <br/>
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&color=F472B6&center=true&vCenter=true&width=500&height=40&repeat=false&lines=Andrea+C." alt="Andrea C." />
-<br/>
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=400&size=16&color=EC4899&center=true&vCenter=true&width=500&height=30&repeat=false&lines=IT+STUDENT+%E2%80%A2+(semi)DEVELOPER" alt="IT STUDENT • DEVELOPER" />
+
+<a href="https://dr34ith.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-dr34ith.vercel.app-DB2777?style=for-the-badge&logo=vercel&logoColor=white&labelColor=500724" />
+</a>
+
+<a href="https://github.com/dr34ith">
+<img src="https://img.shields.io/badge/GitHub-dr34ith-EC4899?style=for-the-badge&logo=github&logoColor=white&labelColor=500724" />
+</a>
 
 </div>
 
-<br/>
+## About
+
+Hi, I'm **Andrea C.**, an IT student who enjoys building things, experimenting with ideas, and figuring out how technology works.
+
+I have a background in **Animation**, which eventually led me into IT and gave me an interest in combining **design, creativity, and development**.
+
+I use this space for my **projects, coursework, experiments, and things I'm currently learning**.
+
+### What I Do
+
+- Design wireframes and user interfaces
+- Build software and mobile projects
+- Experiment with ideas and turn them into projects
+- Explore networking and technology
+- Learn through hands-on work
+
+### Currently Learning
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&color=EC4899&center=true&vCenter=true&width=300&height=36&repeat=false&lines=About" alt="about" />
+<img src="https://img.shields.io/badge/Python-BE185D?style=flat-square&logo=python&logoColor=white&labelColor=500724" />
+<img src="https://img.shields.io/badge/Flutter-DB2777?style=flat-square&logo=flutter&logoColor=white&labelColor=500724" />
+<img src="https://img.shields.io/badge/Networking-EC4899?style=flat-square&labelColor=500724" />
+<img src="https://img.shields.io/badge/Linux-F472B6?style=flat-square&logo=linux&logoColor=white&labelColor=500724" />
+<img src="https://img.shields.io/badge/Git-BE185D?style=flat-square&logo=git&logoColor=white&labelColor=500724" />
 
 </div>
 
-Hi, I'm **Andrea C.**, an **IT student** interested in technology, problem-solving, and continuous learning. This is my academic space for projects, coursework, and topics I'm exploring.
+### A Few Things About Me
 
-<br/>
+- I have TESDA Bookeeping certification ;'>
+- I enjoy both **creative and technical work**.
+- I'm interested in **mobile development** and building useful applications.
+- I like learning by actually making things instead of just reading about them.
+- I'm still learning, still experimenting, and still figuring things out.
+
+---
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&color=EC4899&center=true&vCenter=true&width=300&height=36&repeat=false&lines=What+I+Do" alt="what I do" />
+<a href="https://dr34ith.vercel.app">Portfolio</a>
+&nbsp; · &nbsp;
+<a href="https://github.com/dr34ith">Other Work</a>
 
-</div>
-
-- I design wireframes
-- I develop software projects
-
+<br/><br/>
+<sub><i>Build. Learn. Repeat.</i></sub>
 <br/>
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&color=EC4899&center=true&vCenter=true&width=360&height=36&repeat=false&lines=Currently+Learning" alt="currently learning" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/Python-BE185D?style=flat-square&logo=python&logoColor=white&labelColor=500724" alt="python" />
-<img src="https://img.shields.io/badge/Networking-DB2777?style=flat-square&labelColor=500724" alt="networking" />
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:831843,50:BE185D,100:DB2777&height=90&section=footer" width="100%" />
 </div>
-
-
