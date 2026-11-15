@@ -48,22 +48,32 @@ This account is for my **development work**.
 
 ### Featured Projects
 
-<div align="center">
+<table>
+<tr>
 
-<a href="https://github.com/andreaack/TandaanMoo">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=andreaack&repo=TandaanMoo&bg_color=FDF2F8&title_color=EC4899&text_color=9D174D&icon_color=F472B6&border_color=F9A8D4" alt="TandaanMoo" />
-</a>
-<a href="https://github.com/andreaack/Campus_Lost_And_Found_System">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=andreaack&repo=Campus_Lost_And_Found_System&bg_color=FDF2F8&title_color=EC4899&text_color=9D174D&icon_color=F472B6&border_color=F9A8D4" alt="Campus Lost And Found System" />
-</a>
+<td width="48%" valign="top" bgcolor="#FFF7FB">
 
-<br/>
+**TandaanMoo**
 
-<a href="https://tandaanmoo.vercel.app/">
-<img src="https://img.shields.io/badge/Live_Demo-TandaanMoo-F472B6?style=flat-square&logo=vercel&logoColor=white&labelColor=F9A8D4" alt="TandaanMoo live demo" />
-</a>
-<a href="https://campus-lost-and-found-system-fe.vercel.app/">
-<img src="https://img.shields.io/badge/Live_Demo-Campus_Lost_and_Found-F9A8D4?style=flat-square&logo=vercel&logoColor=white&labelColor=F472B6" alt="Campus Lost And Found System live demo" />
-</a>
+A simple web application for managing reminders and keeping important information organized.
 
-</div>
+**Built with:** HTML · CSS · JavaScript
+
+[Source Code](https://github.com/andreaack/TandaanMoo) · [Live Demo](https://tandaanmoo.vercel.app/)
+
+</td>
+
+<td width="48%" valign="top" bgcolor="#FFF7FB">
+
+**Campus Lost and Found System**
+
+A campus-based system for reporting, managing, and recovering lost items.
+
+**Built with:** Web Development
+
+[Source Code](https://github.com/andreaack/Campus_Lost_And_Found_System) · [Live Demo](https://campus-lost-and-found-system-fe.vercel.app/)
+
+</td>
+
+</tr>
+</table>
