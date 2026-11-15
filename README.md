@@ -50,10 +50,3 @@ I use this space for my **projects, coursework, experiments, and things I'm curr
 <img src="https://img.shields.io/badge/Git-F472B6?style=flat-square&logo=git&logoColor=white" />
 
 </div>
-
-### A Few Things About Me
-
-- I started in college with **no tech background**, and I'm still learning.
-- I'm currently **clutching my college degree**.
-- I have TESDA Bookkeeping certification, but I already forgot how to balance the totals ;'>
-- I enjoy both **creative and technical work**.
