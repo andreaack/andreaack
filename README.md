@@ -11,9 +11,6 @@
 <a href="https://dr34ith.vercel.app">
 <img src="https://img.shields.io/badge/Portfolio-dr34ith.vercel.app-F472B6?style=flat-square&logo=vercel&logoColor=white&labelColor=F9A8D4" alt="Portfolio" />
 </a>
-<a href="https://github.com/dr34ith">
-<img src="https://img.shields.io/badge/GitHub-dr34ith-F9A8D4?style=flat-square&logo=github&logoColor=white&labelColor=F472B6" alt="GitHub" />
-</a>
 
 </div>
 
