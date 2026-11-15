@@ -6,8 +6,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=400&size=19&color=F472B6&center=true&vCenter=true&width=560&height=30&repeat=true&pause=1100&lines=IT+Student;Interested+in+Mobile+Development;Learning+to+Build;Designing+Interfaces;Building+Software;Always+Curious;Still+Figuring+Things+Out" alt="Andrea C." />
 
-<sub><i>2 and a half years as an IT student, because I spent a year studying Animation.</i></sub>
-
 <br/>
 
 <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeGh4aDN1dHI2Z2diMDRxeXRtbmUwczdlZWR0NXV1bzJ2ZHY3czhvaCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/20HHL9gfk3MoP8JAIp/giphy.gif" width="220" alt="cute gif" />
@@ -27,9 +25,9 @@
 
 Hi, I'm **Andrea C.**, an IT student who enjoys building things, experimenting with ideas, and figuring out how technology works.
 
-I started tech **in college with no tech background at all**, so everything I know, I learned along the way. Right now, I'm clutching my college degree 🎓
+I started **in college with no tech background at all**, so everything I know, I learned along the way. I've been an IT student for 2 and a half years because I spent a year studying Animation first, and right now I'm clutching my college degree 🎓
 
-I use this space for my **projects, coursework, experiments, and things I'm currently learning**.
+This account is for my **development work**: projects, coursework, and experiments, plus the things I'm currently learning.
 
 ### What I Do
 
@@ -37,7 +35,6 @@ I use this space for my **projects, coursework, experiments, and things I'm curr
 - Build software and mobile projects
 - Experiment with ideas and turn them into projects
 - Explore networking and technology
-- Learn through hands-on work
 
 ### Currently Learning
 
