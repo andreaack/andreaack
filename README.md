@@ -51,3 +51,17 @@ This account is for my **development work**: projects, school work, and experime
 <img src="https://img.shields.io/badge/Git-F472B6?style=flat-square&logo=git&logoColor=white" alt="Git" />
 
 </div>
+
+
+### Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/andreaack/TandaanMoo">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=andreaack&repo=TandaanMoo&bg_color=FDF2F8&title_color=EC4899&text_color=9D174D&icon_color=F472B6&border_color=F9A8D4" alt="TandaanMoo" />
+</a>
+<a href="https://github.com/andreaack/Campus_Lost_And_Found_System">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=andreaack&repo=Campus_Lost_And_Found_System&bg_color=FDF2F8&title_color=EC4899&text_color=9D174D&icon_color=F472B6&border_color=F9A8D4" alt="Campus Lost And Found System" />
+</a>
+
+</div>
