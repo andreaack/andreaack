@@ -34,15 +34,11 @@ This account is for my **development work**: projects, school work, and experime
 <br clear="right"/>
 
 ### What I Do
-
-<img align="right" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeGh4aDN1dHI2Z2diMDRxeXRtbmUwczdlZWR0NXV1bzJ2ZHY3czhvaCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/20HHL9gfk3MoP8JAIp/giphy.gif" width="200" alt="cute gif" />
-
 - Design app screens and layouts
 - Build software and mobile apps
 - Turn my ideas into projects
 - Learn about networking
 
-<br clear="right"/>
 
 ### Currently Learning
 
