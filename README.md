@@ -19,26 +19,20 @@
 
 ## About
 
-<img align="right" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeGh4aDN1dHI2Z2diMDRxeXRtbmUwczdlZWR0NXV1bzJ2ZHY3czhvaCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/20HHL9gfk3MoP8JAIp/giphy.gif" width="200" alt="cute gif" />
+<img align="right" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeGh4aDN1dHI2Z2diMDRxeXRtbmUwczdlZWR0NXV1bzJ2ZHY3czhvaCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/20HHL9gfk3MoP8JAIp/giphy.gif" width="160" alt="cute gif" />
 
-Hi, I'm **Andrea C.** I like building things and learning how technology works.
+Hi, I'm **Andrea C.** I like building things and learning how technology works. I started college with **no tech background** and switched to IT after a year of **Animation**, so I've been studying IT for **2 and a half years** now. I'm clutching on to finish my degree, and I’m looking forward to graduATE in IT within a span of only 3 years 🎓
 
-I had **no tech background** when I started college. I studied **Animation** for a year, then switched to IT.
-
-I've been studying IT for **2 and a half years**. Looking forward to graduATE IT on span of only 3 years. 
-
-Right now, I'm clutching on to finish my college degree 🎓
-
-This account is for my **development work**: projects, school work, and experiments, plus the things I'm learning.
+This account is for my **development work**.
 
 <br clear="right"/>
 
 ### What I Do
+
 - Design app screens and layouts
 - Build software and mobile apps
 - Turn my ideas into projects
 - Learn about networking
-
 
 ### Currently Learning
 
@@ -52,7 +46,6 @@ This account is for my **development work**: projects, school work, and experime
 
 </div>
 
-
 ### Featured Projects
 
 <div align="center">
@@ -62,6 +55,15 @@ This account is for my **development work**: projects, school work, and experime
 </a>
 <a href="https://github.com/andreaack/Campus_Lost_And_Found_System">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=andreaack&repo=Campus_Lost_And_Found_System&bg_color=FDF2F8&title_color=EC4899&text_color=9D174D&icon_color=F472B6&border_color=F9A8D4" alt="Campus Lost And Found System" />
+</a>
+
+<br/>
+
+<a href="https://tandaanmoo.vercel.app/">
+<img src="https://img.shields.io/badge/Live_Demo-TandaanMoo-F472B6?style=flat-square&logo=vercel&logoColor=white&labelColor=F9A8D4" alt="TandaanMoo live demo" />
+</a>
+<a href="https://campus-lost-and-found-system-fe.vercel.app/">
+<img src="https://img.shields.io/badge/Live_Demo-Campus_Lost_and_Found-F9A8D4?style=flat-square&logo=vercel&logoColor=white&labelColor=F472B6" alt="Campus Lost And Found System live demo" />
 </a>
 
 </div>
