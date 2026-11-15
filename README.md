@@ -8,10 +8,6 @@
 
 <br/>
 
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeGh4aDN1dHI2Z2diMDRxeXRtbmUwczdlZWR0NXV1bzJ2ZHY3czhvaCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/20HHL9gfk3MoP8JAIp/giphy.gif" width="220" alt="cute gif" />
-
-<br/>
-
 <a href="https://dr34ith.vercel.app">
 <img src="https://img.shields.io/badge/Portfolio-dr34ith.vercel.app-F472B6?style=flat-square&logo=vercel&logoColor=white&labelColor=F9A8D4" />
 </a>
@@ -30,6 +26,8 @@ I started **in college with no tech background at all**, so everything I know, I
 This account is for my **development work**: projects, coursework, and experiments, plus the things I'm currently learning.
 
 ### What I Do
+
+<img align="right" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeGh4aDN1dHI2Z2diMDRxeXRtbmUwczdlZWR0NXV1bzJ2ZHY3czhvaCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/20HHL9gfk3MoP8JAIp/giphy.gif" width="200" alt="cute gif" />
 
 - Design wireframes and user interfaces
 - Build software and mobile projects
