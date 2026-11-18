@@ -31,21 +31,23 @@ Hi, I'm **Andrea.** I like building things and learning how technology works. I 
 
 **Skills & Tools**
 
-- Exploring **different programming languages**
+- Exploring **different programming languages** for web development
 - **Python and SQL** for scripting and working with data
 - **Git and GitHub** for version control
-- Hands-on with **Linux** and my own **homelab**, and just started exploring **Parrot OS**
-- Currently learning **Flutter** and exploring my **analysis skills** through **defensive security** and **networking**
+- Hands-on with **Linux** and my own **homelab**
+- Currently learning **Flutter** and exploring my **analysis skills** through **defensive security**
 
 #### Let's Connect
 
-Always happy to learn from others, collaborate on projects, or just talk tech. Feel free to reach out!
+I'm happy to learn from others, collaborate on projects/ctfs, or just talking. Feel free to reach out! 
 
 <div align="center">
 
 <a href="https://dr34ith.vercel.app">
 <img src="https://img.shields.io/badge/Visit%20my%20Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit my Portfolio" />
 </a>
+
+<img src="https://img.shields.io/badge/Talk at-Discord-9D00FF?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: im_dreaith" />
 
 <br/><br/>
 
