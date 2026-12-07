@@ -8,7 +8,7 @@
 
 <br/>
 
-<a href="https://andreacck.github.io">
+<a href="https://dr34ith.github.io">
 <img src="https://img.shields.io/badge/Learning%20Log-F472B6?style=for-the-badge&logo=github&logoColor=white" alt="Learning Log" />
 </a>
 <a href="https://medium.com/@dreaithBlog">
