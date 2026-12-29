@@ -25,7 +25,7 @@
 
 ### ☞ Contact
 
-Open to collabs, CTFs, or just a chat.
+I'm still learning, so I'd be grateful for any opportunities , CTF's/activites , or chat where I can grow.
 
 <div align="center">
 
