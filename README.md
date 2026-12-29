@@ -9,7 +9,7 @@
 <a href="https://dr34ith.github.io"><img src="https://raster.shields.io/badge/LEARNING%20LOG-000000?style=for-the-badge" alt="Learning Log" /></a>
 <a href="https://medium.com/@dreaithBlog"><img src="https://raster.shields.io/badge/MEDIUM-000000?style=for-the-badge" alt="Medium" /></a>
 <a href="mailto:onlyandrea.cunanan@gmail.com"><img src="https://raster.shields.io/badge/EMAIL-000000?style=for-the-badge" alt="Email" /></a>
-<img src="https://raster.shields.io/badge/DISCORD%3A%20im__dreaith-000000?style=for-the-badge" alt="Discord: drea1th" />
+<img src="https://raster.shields.io/badge/DISCORD%3A%20-000000?style=for-the-badge" alt="Discord: drea1th" />
 
 <sub>◆ &nbsp; ◇ &nbsp; ◆</sub>
 
