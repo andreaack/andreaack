@@ -8,8 +8,8 @@
 
 <a href="https://dr34ith.github.io"><img src="https://raster.shields.io/badge/LEARNING%20LOG-000000?style=for-the-badge" alt="Learning Log" /></a>
 <a href="https://medium.com/@dreaithBlog"><img src="https://raster.shields.io/badge/MEDIUM-000000?style=for-the-badge" alt="Medium" /></a>
-<a href="mailto:onlyandrea.cunanan@gmail.com"><img src="https://raster.shields.io/badge/EMAIL-000000?style=for-the-badge" alt="Email" /></a>
-<img src="https://raster.shields.io/badge/DISCORD%20-000000?style=for-the-badge" alt="Discord: drea1th" />
+<a href="mailto:dr34ith@gmail.com"><img src="https://raster.shields.io/badge/EMAIL-000000?style=for-the-badge" alt="Email" /></a>
+<a href="https://raster.shields.io/badge/andreiack-000000?style=for-the-badge"><img src="https://raster.shields.io/badge/DISCORD-000000?style=for-the-badge" alt="Discord" /></a>
 
 <sub>◆ &nbsp; ◇ &nbsp; ◆</sub>
 
