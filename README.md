@@ -19,7 +19,7 @@
 
 ### ☞ About
 
-> Hi, I'm **Andrea.** As of 2026, I'm only **2 and a half years into IT**, and I'm clutching on to finish my degree. I like building things and learning how technology works.
+> Hi, I'm **Andrea.** As of Dec 2026 , I'm only **2 and a half years as a BSIT student**, and I'm clutching on to finish my degree. I like building things and learning how technology works.
 
 <div align="center"><sub>──────────── ✦ ────────────</sub></div>
 
